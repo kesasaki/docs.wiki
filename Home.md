@@ -1,0 +1,3 @@
+Heroku
+Mindfulness
+Strength finder
